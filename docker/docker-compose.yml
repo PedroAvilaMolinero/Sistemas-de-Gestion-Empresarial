@@ -1,0 +1,11 @@
+# Uso: desarrollo local. El curso publicado sale de GitHub Pages.
+name: sistemas-de-gestion-empresarial
+
+services:
+  web:
+    build: .
+    ports:
+      - "127.0.0.1:4000:4000"
+    volumes:
+      - ..:/site:ro
+    restart: unless-stopped
